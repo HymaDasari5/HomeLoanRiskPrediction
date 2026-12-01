@@ -71,11 +71,3 @@ import pandas as pd
 model = joblib.load("hmeq_final_model.pkl")
 new_borrowers = pd.read_csv("new_borrowers.csv")  # same columns as hmeq.csv, without BAD
 predictions = model.predict(new_borrowers)
-Project Structure
-├── HomeloanRiskPrediction_code.ipynb
-├── hmeq.csv
-├── hmeq_final_model.pkl
-└── README.md
-Author
-
-Hyma Dasari B.Tech in Computer Science and Engineering, Acharya Nagarjuna University
